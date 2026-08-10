@@ -1,0 +1,234 @@
+/* ==========================================================================
+   Proposta Individual de ACE — Projeto LIAC
+   Estilos específicos do formulário multi-etapas
+   ========================================================================== */
+
+.ace-hero {
+  padding: var(--space-6) 0 var(--space-4);
+  background: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 100%);
+  color: #fff;
+}
+.ace-hero-inner { max-width: 760px; }
+.ace-hero .eyebrow { color: var(--gold-400); }
+.ace-hero .eyebrow::before { background: var(--gold-400); }
+.ace-hero h1 {
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+  margin-top: var(--space-1);
+}
+.ace-hero-sub {
+  margin-top: var(--space-2);
+  color: rgba(255,255,255,0.78);
+  font-size: 1.02rem;
+}
+.ace-intro {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  color: rgba(255,255,255,0.85);
+  font-size: 0.98rem;
+}
+.ace-intro a { color: var(--gold-400); text-decoration: underline; }
+
+.ace-form-section { padding: var(--space-5) 0 var(--space-7); }
+.ace-form-container { max-width: 760px; }
+
+.ace-noscript {
+  background: var(--gold-100);
+  border: 1px solid var(--gold-400);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+  color: var(--navy-900);
+}
+
+/* ---- Barra de progresso ---- */
+.ace-progress {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--bg);
+  padding: var(--space-3) 0 var(--space-2);
+}
+.ace-progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+#aceProgressText { font-weight: 700; color: var(--navy-800); font-size: 0.9rem; }
+#aceProgressTitle { color: var(--ink-700); font-size: 0.9rem; }
+.ace-progress-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--ink-100);
+  overflow: hidden;
+}
+.ace-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-500), var(--navy-600));
+  border-radius: 999px;
+  transition: width 0.3s ease;
+  width: 11%;
+}
+
+/* ---- Cartão de etapa ---- */
+.ace-step {
+  background: var(--paper);
+  border: 1px solid var(--ink-100);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-4);
+  margin: 0 0 var(--space-3);
+}
+.ace-step[disabled] { display: none; }
+.ace-step legend {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--navy-900);
+  padding: 0;
+  margin-bottom: var(--space-2);
+}
+.ace-step-help {
+  color: var(--ink-700);
+  font-size: 0.95rem;
+  margin-bottom: var(--space-3);
+}
+
+.ace-field { margin-bottom: var(--space-3); }
+.ace-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+@media (max-width: 640px) {
+  .ace-field-row { grid-template-columns: 1fr; }
+}
+
+label { display: block; font-weight: 600; color: var(--navy-900); margin-bottom: 0.4rem; font-size: 0.95rem; }
+.req { color: var(--ods-4); }
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--ink-300);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  color: var(--ink-900);
+  background: var(--paper);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--navy-600);
+  box-shadow: 0 0 0 3px rgba(37, 99, 163, 0.15);
+}
+textarea { resize: vertical; min-height: 6rem; }
+input:user-invalid, textarea:user-invalid, select:user-invalid { border-color: var(--ods-4); }
+
+.ace-help { margin-top: 0.4rem; color: var(--ink-500); font-size: 0.85rem; }
+.ace-charcount { margin-top: 0.3rem; font-size: 0.8rem; color: var(--ink-500); text-align: right; }
+.ace-charcount--ok { color: #1a7a44; font-weight: 600; }
+
+/* ---- Grupos de opções (radio / checkbox) ---- */
+.ace-radio-group, .ace-checkbox-group {
+  border: none;
+  padding: 0;
+  margin: 0 0 var(--space-3);
+}
+.ace-radio-group legend, .ace-checkbox-group legend {
+  font-weight: 600;
+  color: var(--navy-900);
+  font-size: 0.95rem;
+  margin-bottom: 0.6rem;
+  padding: 0;
+}
+.ace-options { display: flex; flex-direction: column; gap: 0.5rem; }
+.ace-radio, .ace-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--ink-300);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 0.95rem;
+  color: var(--ink-900);
+  transition: border-color 0.15s, background 0.15s;
+}
+.ace-radio:hover, .ace-checkbox:hover { border-color: var(--navy-500); background: var(--gold-100); }
+.ace-radio input, .ace-checkbox input { margin-top: 0.2rem; flex-shrink: 0; }
+.ace-radio:has(input:checked), .ace-checkbox:has(input:checked) {
+  border-color: var(--navy-600);
+  background: rgba(37, 99, 163, 0.06);
+}
+.ace-declaracoes .ace-options { gap: 0.6rem; }
+
+.ace-error-msg { color: var(--ods-4); font-size: 0.85rem; margin-top: 0.4rem; font-weight: 600; }
+
+.ace-honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* ---- Navegação entre etapas ---- */
+.ace-step-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+.ace-step-nav .btn:only-child { margin-left: auto; }
+
+.ace-submit-error {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  background: #fdecec;
+  border: 1px solid var(--ods-4);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  margin-top: var(--space-3);
+  color: var(--navy-900);
+}
+.ace-submit-error .icon { width: 22px; height: 22px; color: var(--ods-4); margin-top: 2px; }
+.ace-submit-error a { color: var(--navy-700); font-weight: 700; }
+.ace-fallback-text {
+  width: 100%;
+  margin: 0.5rem 0;
+  font-family: monospace;
+  font-size: 0.8rem;
+  background: var(--paper);
+}
+
+/* ---- Tela de sucesso ---- */
+.ace-success {
+  background: var(--paper);
+  border: 1px solid var(--ink-100);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-5);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+.ace-success-icon {
+  width: 56px; height: 56px;
+  color: #1a7a44;
+  background: #e6f7ee;
+  border-radius: 999px;
+  padding: 12px;
+  margin-bottom: var(--space-1);
+}
+.ace-success h2 { color: var(--navy-900); font-size: 1.6rem; }
+.ace-success p { color: var(--ink-700); max-width: 560px; }
+.ace-success .btn { margin-top: var(--space-3); }

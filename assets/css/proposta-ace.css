@@ -3,6 +3,10 @@
    Estilos específicos do formulário multi-etapas
    ========================================================================== */
 
+/* Garante que o atributo `hidden` sempre vença regras de `display` mais
+   específicas (ex: .ace-success e .ace-submit-error usam display: flex). */
+[hidden] { display: none !important; }
+
 .ace-hero {
   padding: var(--space-6) 0 var(--space-4);
   background: linear-gradient(180deg, var(--navy-900) 0%, var(--navy-800) 100%);

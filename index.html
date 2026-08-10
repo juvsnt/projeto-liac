@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto LIAC — Plataforma Extensionista de Soluções Computacionais e Transformação Digital</title>
+<meta name="description" content="Projeto LIAC (UNEMAT): ação de extensão vinculada ao PIXEL que promove inclusão digital, capacitação tecnológica e desenvolvimento colaborativo de soluções computacionais para a comunidade de Alto Araguaia e Rondonópolis - MT.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Projeto LIAC — UNEMAT">
+<meta property="og:description" content="Plataforma Extensionista de Soluções Computacionais e Transformação Digital, vinculada ao PIXEL/UNEMAT.">
+<meta property="og:type" content="website">
+</head>
+<body>
+
+<!-- ==========================================================================
+     Sprite de ícones SVG (uso interno via <use xlink:href="#icon-...">)
+     ========================================================================== -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <defs>
+    <symbol id="icon-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="14" r="2"/><circle cx="19" cy="14" r="2"/><circle cx="12" cy="21" r="1.6"/><path d="M12 6v3M6.6 12.6 10.3 9M17.4 12.6 13.7 9M6.5 15.6 10.8 19.6M17.5 15.6 13.2 19.6"/></symbol>
+    <symbol id="icon-link-broken" viewBox="0 0 24 24"><path d="M9 15 15 9"/><path d="M13 6.5 15 4.5a3.5 3.5 0 0 1 5 5l-2 2"/><path d="M11 17.5 9 19.5a3.5 3.5 0 0 1-5-5l2-2"/><path d="m19 5-2 2M5 19l2-2"/></symbol>
+    <symbol id="icon-cogs" viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><path d="M9 3.5v1.4M9 13.1v1.4M14.6 9h-1.4M4.8 9H3.4M13.1 4.9l-1 1M5.9 12.1l-1 1M13.1 13.1l-1-1M5.9 5.9l-1-1"/><circle cx="17" cy="17" r="2.6"/><path d="M17 12.9v1.1M17 20v1.1M21.1 17H20M14 17h-1.1M19.6 14.4l-.8.8M15.2 18.8l-.8.8M19.6 19.6l-.8-.8M15.2 15.2l-.8-.8"/></symbol>
+    <symbol id="icon-building" viewBox="0 0 24 24"><path d="M4 21V6l8-3 8 3v15"/><path d="M4 21h16M9 21v-4h6v4M9 10h.01M9 14h.01M15 10h.01M15 14h.01M12 4v3"/></symbol>
+    <symbol id="icon-building-2" viewBox="0 0 24 24"><rect x="4" y="9" width="7" height="12"/><rect x="13" y="4" width="7" height="17"/><path d="M7 13h1M7 17h1M16 8h1M16 12h1M16 16h1"/></symbol>
+    <symbol id="icon-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/></symbol>
+    <symbol id="icon-handshake" viewBox="0 0 24 24"><path d="M2 12.5 6 9l3 2.3 3-2.3"/><path d="m22 12.5-4-3.5-3 2.3-1.3-1L11 12l2.3 2.3a1.6 1.6 0 0 0 2.2 0L18 12"/><path d="m6 9-3 3.2 3 3.3M18 9l3 3.2-2.6 2.8"/></symbol>
+    <symbol id="icon-megaphone" viewBox="0 0 24 24"><path d="M3 11v2a2 2 0 0 0 2 2h1l2 5h2l-1.4-5H10l9 4V6l-9 4H5a2 2 0 0 0-2 1Z"/><path d="M19 9v6"/></symbol>
+    <symbol id="icon-listen" viewBox="0 0 24 24"><rect x="4" y="4" width="10" height="13" rx="1.2"/><path d="M7 8h4M7 11h4M7 14h2"/><path d="M17 9a4 4 0 0 1 0 6"/><path d="M19.3 7a7 7 0 0 1 0 10"/></symbol>
+    <symbol id="icon-puzzle" viewBox="0 0 24 24"><path d="M4 8h3.5a1.5 1.5 0 1 1 0 3H4v3.5a1.5 1.5 0 1 0 3 0V13h3.5a1.5 1.5 0 1 0 0-3H10V6.5A1.5 1.5 0 1 1 13 6.5V8h3v3.5a1.5 1.5 0 1 1 0 3H20"/></symbol>
+    <symbol id="icon-gear-check" viewBox="0 0 24 24"><path d="M11 3.5 12 2l1 1.5 1.7-.6 1 1.6 1.8.1.4 1.8 1.6.9-.4 1.8 1.2 1.4-1.2 1.4.4 1.8-1.6.9-.4 1.8-1.8.1-1 1.6-1.7-.6L12 22l-1-1.5-1.7.6-1-1.6-1.8-.1-.4-1.8-1.6-.9.4-1.8L3.7 13l1.2-1.4-.4-1.8 1.6-.9.4-1.8 1.8-.1 1-1.6Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="icon-cap" viewBox="0 0 24 24"><path d="m2 9 10-4 10 4-10 4Z"/><path d="M6 11v5c0 1.1 2.7 2 6 2s6-.9 6-2v-5M22 9v6"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 8h18"/><path d="m9 12-2 2 2 2M13 12l2 2-2 2"/></symbol>
+    <symbol id="icon-wifi-book" viewBox="0 0 24 24"><path d="M4 19.5V6a2 2 0 0 1 2-2h13v14H6a2 2 0 0 0 0 4h13"/><path d="M9 9c1.9-1.4 4.1-1.4 6 0M10.3 11c1-.7 2.4-.7 3.4 0M11.7 13h.01"/></symbol>
+    <symbol id="icon-people" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.6"/><path d="M2.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6"/><path d="M14.3 14.3c2.6.2 4.7 2.6 4.7 5.7"/></symbol>
+    <symbol id="icon-shield-check" viewBox="0 0 24 24"><path d="M12 2.5 20 6v6c0 5-3.4 8.4-8 9.5C7.4 20.4 4 17 4 12V6Z"/><path d="m9 12 2 2 4-4.5"/></symbol>
+    <symbol id="icon-brain" viewBox="0 0 24 24"><path d="M9 4.5a2.7 2.7 0 0 0-2.6 3.4A3 3 0 0 0 5 13a3 3 0 0 0 1.8 5.3A2.6 2.6 0 0 0 9 21V4.5Z"/><path d="M15 4.5a2.7 2.7 0 0 1 2.6 3.4A3 3 0 0 1 19 13a3 3 0 0 1-1.8 5.3A2.6 2.6 0 0 1 15 21V4.5ZM9 8h1.5M9 12h2M9 16h1.8M13.5 8H15M13 12h2M13.2 16H15"/></symbol>
+    <symbol id="icon-family" viewBox="0 0 24 24"><circle cx="8" cy="6" r="2.2"/><circle cx="16" cy="6" r="2.2"/><circle cx="12" cy="9.5" r="1.7"/><path d="M4 20c0-3 1.8-5 4-5s4 2 4 5M12 20c0-2.6 1.5-4.3 3.2-4.3M20 20c0-3-1.8-5-4-5"/></symbol>
+    <symbol id="icon-student" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.2"/><path d="M5 21c0-4 3-6.5 7-6.5S19 17 19 21"/><path d="M19 8l2-.8-2-.8"/></symbol>
+    <symbol id="icon-columns" viewBox="0 0 24 24"><path d="M3 21h18M4 21V10M20 21V10M2 10l10-6 10 6M7 10v6M12 10v6M17 10v6"/></symbol>
+    <symbol id="icon-chart-up" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M4 20h16"/><path d="m14 6 3-2 3 2"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M12 21.5S5 15 5 9.8a7 7 0 0 1 14 0C19 15 12 21.5 12 21.5Z"/><circle cx="12" cy="9.6" r="2.4"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15.5M14 6l6 6-6 6"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><path d="M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M14 4h6v6M20 4 10 14"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m4 12 6 6 10-12"/></symbol>
+    <symbol id="icon-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M9 13h6M9 17h6M9 9h2"/></symbol>
+    <symbol id="icon-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m3 17 5.5-5.5a2 2 0 0 1 2.8 0L18 18"/></symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+    <symbol id="icon-school" viewBox="0 0 24 24"><path d="m2 8 10-4 10 4-10 4Z"/><path d="M6 10.5V16c0 1.2 2.7 2 6 2s6-.8 6-2v-5.5M4 12v6"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+    <symbol id="icon-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h13l-3 4 3 4H5"/></symbol>
+  </defs>
+</svg>
+
+<!-- ==========================================================================
+     Cabeçalho / Navegação
+     ========================================================================== -->
+<header class="site-header">
+  <div class="container">
+    <a href="#top" class="brand">
+      <span class="brand-mark"><svg class="icon" style="width:22px;height:22px"><use href="#icon-network"/></svg></span>
+      <span class="brand-text">
+        <strong>Projeto LIAC</strong>
+        <span>Extensão · UNEMAT</span>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#ecossistema">Ecossistema</a>
+      <a href="#metodologia">Metodologia</a>
+      <a href="#cronograma">Cronograma</a>
+      <a href="#impacto">Impacto</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#documentos">Documentos</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#equipe" class="btn btn-outline">Fale conosco</a>
+      <a href="projeto_liac.pdf" class="btn btn-primary" target="_blank" rel="noopener">
+        <svg class="icon"><use href="#icon-doc"/></svg> Proposta completa
+      </a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <svg><use href="#icon-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <a href="#top" class="brand">
+      <span class="brand-mark"><svg class="icon" style="width:22px;height:22px"><use href="#icon-network"/></svg></span>
+      <span class="brand-text"><strong style="color:#fff">Projeto LIAC</strong></span>
+    </a>
+    <button class="mobile-menu-close" id="mobileClose" aria-label="Fechar menu"><svg><use href="#icon-close"/></svg></button>
+  </div>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#ecossistema">Ecossistema</a>
+    <a href="#metodologia">Metodologia</a>
+    <a href="#cronograma">Cronograma</a>
+    <a href="#impacto">Impacto</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#documentos">Documentos</a>
+  </nav>
+  <a href="projeto_liac.pdf" class="btn btn-primary" target="_blank" rel="noopener">Ver proposta completa</a>
+</div>
+
+<main id="top">
+
+<!-- ==========================================================================
+     HERO
+     ========================================================================== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-copy">
+      <div class="hero-badges">
+        <span class="badge"><span class="dot"></span> Em execução · 2026–2027</span>
+        <span class="badge">Código PJ305-2026</span>
+        <span class="badge badge-gold">Nota de avaliação 9.1</span>
+      </div>
+      <h1>Tecnologia a serviço das pessoas: a <em>transformação digital</em> como ação de extensão</h1>
+      <p class="hero-lead">O Projeto LIAC é a vertente extensionista do PIXEL — Laboratório de Inovação em Inteligência Artificial e Computação Aplicada da UNEMAT — dedicada a aproximar universidade e comunidade por meio de inclusão digital, capacitação tecnológica e desenvolvimento colaborativo de soluções computacionais.</p>
+      <div class="hero-actions">
+        <a href="#sobre" class="btn btn-primary"><svg class="icon"><use href="#icon-arrow-right"/></svg> Conhecer o projeto</a>
+        <a href="apresentacao_liac.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Ver apresentação</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>500</strong><span>pessoas estimadas</span></div>
+        <div><strong>2</strong><span>laboratórios · 2 municípios</span></div>
+        <div><strong>15</strong><span>vagas para discentes</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400" fill="none">
+        <defs>
+          <linearGradient id="gradLine" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#dcb35c"/>
+            <stop offset="1" stop-color="#1a4d82"/>
+          </linearGradient>
+        </defs>
+        <g stroke="url(#gradLine)" stroke-width="1.4" opacity="0.85">
+          <line x1="200" y1="40" x2="80" y2="140"/>
+          <line x1="200" y1="40" x2="320" y2="140"/>
+          <line x1="200" y1="40" x2="200" y2="200"/>
+          <line x1="80" y1="140" x2="200" y2="200"/>
+          <line x1="320" y1="140" x2="200" y2="200"/>
+          <line x1="80" y1="140" x2="60" y2="260"/>
+          <line x1="320" y1="140" x2="340" y2="260"/>
+          <line x1="200" y1="200" x2="130" y2="290"/>
+          <line x1="200" y1="200" x2="270" y2="290"/>
+          <line x1="60" y1="260" x2="130" y2="290"/>
+          <line x1="340" y1="260" x2="270" y2="290"/>
+          <line x1="130" y1="290" x2="200" y2="360"/>
+          <line x1="270" y1="290" x2="200" y2="360"/>
+          <line x1="80" y1="140" x2="320" y2="140"/>
+          <line x1="60" y1="260" x2="340" y2="260"/>
+        </g>
+        <g fill="#f5f7fa">
+          <circle cx="200" cy="40" r="6"/>
+          <circle cx="80" cy="140" r="5"/>
+          <circle cx="320" cy="140" r="5"/>
+          <circle cx="200" cy="200" r="7"/>
+          <circle cx="60" cy="260" r="4.5"/>
+          <circle cx="340" cy="260" r="4.5"/>
+          <circle cx="130" cy="290" r="5"/>
+          <circle cx="270" cy="290" r="5"/>
+          <circle cx="200" cy="360" r="6"/>
+        </g>
+        <g fill="#dcb35c">
+          <circle cx="200" cy="200" r="3.2"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     SOBRE / JUSTIFICATIVA
+     ========================================================================== -->
+<section class="section" id="sobre">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <span class="eyebrow">Sobre o projeto</span>
+        <h2 style="font-size:clamp(1.6rem,3vw,2.1rem);color:var(--navy-900);margin-bottom:1rem;">Democratizar o conhecimento tecnológico é papel da universidade pública</h2>
+        <div class="about-copy">
+          <p class="lead">A transformação digital vem modificando profundamente as relações sociais, econômicas, educacionais e institucionais — mas uma parcela significativa da população ainda enfrenta dificuldades de acesso à informação, inclusão digital e aproveitamento das oportunidades da economia digital.</p>
+          <p>Nesse contexto, as universidades públicas possuem papel fundamental na democratização do conhecimento científico e tecnológico, atuando como agentes de desenvolvimento social e regional. O Projeto LIAC surge como iniciativa vinculada ao PIXEL, buscando transformar conhecimentos produzidos no ambiente acadêmico em ações extensionistas voltadas ao fortalecimento da cidadania digital, da autonomia tecnológica e da inclusão social.</p>
+          <blockquote class="pull-quote">Por meio da interação dialógica entre universidade e comunidade, o projeto promove processos colaborativos de identificação de demandas, compartilhamento de saberes, capacitação tecnológica e construção participativa de soluções computacionais.</blockquote>
+          <p>Todas as atividades desenvolvidas no âmbito do projeto são ofertadas <strong>gratuitamente</strong> à comunidade participante, priorizando organizações sociais, escolas, instituições públicas, associações comunitárias e pequenos empreendedores.</p>
+        </div>
+      </div>
+      <div class="stat-stack reveal">
+        <div class="card stat-card">
+          <div class="icon-tile gold"><svg class="icon"><use href="#icon-flag"/></svg></div>
+          <div><strong>Nacional</strong><span>Abrangência da ação de extensão</span></div>
+        </div>
+        <div class="card stat-card">
+          <div class="icon-tile gold"><svg class="icon"><use href="#icon-building"/></svg></div>
+          <div><strong>FALECT · AIA</strong><span>Faculdade de Letras, Ciências Sociais e Tecnológicas — unidade proponente</span></div>
+        </div>
+        <div class="card stat-card">
+          <div class="icon-tile gold"><svg class="icon"><use href="#icon-target"/></svg></div>
+          <div><strong>Tecnologia e Produção</strong><span>Área principal · Ciências Exatas e da Terra (CNPq)</span></div>
+        </div>
+        <div class="card stat-card">
+          <div class="icon-tile gold"><svg class="icon"><use href="#icon-check"/></svg></div>
+          <div><strong>Ação autofinanciada</strong><span>Sem bolsas vinculadas · atividades 100% gratuitas</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     ECOSSISTEMA
+     ========================================================================== -->
+<section class="section section--alt" id="ecossistema">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Ecossistema de conexões</span>
+      <h2>Onde a pesquisa encontra a comunidade</h2>
+      <p>A universidade atua como elo entre a transformação digital em curso na sociedade e o gap de acesso ainda enfrentado por parte da população — e é nesse espaço que o Projeto LIAC se posiciona.</p>
+    </div>
+
+    <div class="eco-triad reveal">
+      <div class="eco-col navy">
+        <svg class="eco-col-icon icon" style="color:#dcb35c"><use href="#icon-network"/></svg>
+        <h3>Transformação Digital</h3>
+        <ul>
+          <li><svg><use href="#icon-check"/></svg> Novas competências exigidas</li>
+          <li><svg><use href="#icon-check"/></svg> Automação de processos</li>
+          <li><svg><use href="#icon-check"/></svg> Economia digital em expansão</li>
+        </ul>
+      </div>
+      <div class="eco-col center">
+        <svg class="eco-col-icon icon" style="color:var(--navy-800)"><use href="#icon-cogs"/></svg>
+        <h3>A Universidade</h3>
+        <p style="font-size:0.92rem;color:var(--ink-700)">Agente de desenvolvimento social focada na democratização do conhecimento científico e tecnológico.</p>
+      </div>
+      <div class="eco-col light">
+        <svg class="eco-col-icon icon" style="color:var(--navy-700)"><use href="#icon-link-broken"/></svg>
+        <h3>Gap de Acesso</h3>
+        <ul>
+          <li><svg><use href="#icon-check"/></svg> Dificuldade de acesso à informação</li>
+          <li><svg><use href="#icon-check"/></svg> Exclusão digital</li>
+          <li><svg><use href="#icon-check"/></svg> Limitação no uso de tecnologias</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="lab-pair reveal">
+      <div class="card lab-card">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-building"/></svg></div>
+        <h4>LIAC</h4>
+        <p>Laboratório de Inovação e Aplicações Computacionais — o ambiente do projeto.</p>
+        <span class="loc"><svg class="icon" style="width:14px;height:14px"><use href="#icon-pin"/></svg> Campus de Alto Araguaia</span>
+      </div>
+      <div class="card lab-card">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-building-2"/></svg></div>
+        <h4>PIXEL</h4>
+        <p>Laboratório de Inovação em Inteligência Artificial e Computação Aplicada — a base científica.</p>
+        <span class="loc"><svg class="icon" style="width:14px;height:14px"><use href="#icon-pin"/></svg> Núcleo Pedagógico de Rondonópolis</span>
+      </div>
+    </div>
+
+    <div class="flow-diagram reveal">
+      <div class="card flow-node origin">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-cpu"/></svg></div>
+        <h4>Origem: PIXEL</h4>
+        <p>Pesquisa aplicada em IA e visão computacional</p>
+        <span class="tag">Ambiente estratégico de produção científica</span>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">
+        <svg class="icon" style="stroke-width:1.4"><use href="#icon-arrow-right"/></svg>
+        <div style="text-align:center;font-size:0.78rem;font-weight:700;color:var(--navy-700);margin-top:0.3rem">Compartilhamento<br>de saberes</div>
+      </div>
+      <div class="card flow-node dest">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-handshake"/></svg></div>
+        <h4>Destino: Projeto LIAC</h4>
+        <p>Vertente extensionista — inclusão digital e capacitação</p>
+        <span class="tag">Promoção da inovação social</span>
+      </div>
+    </div>
+
+    <div class="venn-wrap">
+      <div class="venn reveal">
+        <svg viewBox="0 0 300 260" aria-hidden="true">
+          <circle cx="120" cy="100" r="85" fill="#2563a3" opacity="0.55"/>
+          <circle cx="180" cy="100" r="85" fill="#94a3b8" opacity="0.5"/>
+          <circle cx="150" cy="165" r="85" fill="#64748b" opacity="0.45"/>
+          <text x="75" y="75" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0a1f35">Extensão</text>
+          <text x="190" y="75" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0a1f35">Pesquisa</text>
+          <text x="115" y="225" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#fff">Ensino</text>
+        </svg>
+      </div>
+      <div class="card venn-callout reveal">
+        <span class="eyebrow" style="margin-bottom:0.5rem">Indissociabilidade</span>
+        <h4>Extensão, pesquisa e ensino, juntos</h4>
+        <p><strong>Extensão</strong> — Projeto LIAC, intervenção social e construção compartilhada. <strong>Pesquisa</strong> — base científica e tecnológica do PIXEL. <strong>Ensino</strong> — 15 vagas para discentes em creditação.</p>
+        <p style="margin-top:0.6rem">Juntas, formam a base para a formação cidadã e a prática profissional dos estudantes do Bacharelado em Ciência da Computação, por meio da interação dialógica com a sociedade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     OBJETIVOS & ODS
+     ========================================================================== -->
+<section class="section" id="objetivos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Objetivos</span>
+      <h2>Do diagnóstico à devolutiva à comunidade</h2>
+      <p>Quatro objetivos específicos estruturam o cronograma do projeto, cada um com atividades e carga horária dedicada.</p>
+    </div>
+
+    <p class="objective-lead reveal">Promover a inclusão digital, a transformação tecnológica e o fortalecimento da cidadania digital por meio da integração entre universidade e comunidade, utilizando o conhecimento científico produzido no PIXEL para desenvolver ações extensionistas de capacitação, compartilhamento de saberes, desenvolvimento colaborativo de soluções computacionais e democratização do acesso às tecnologias digitais.</p>
+
+    <div class="obj-list reveal">
+      <div class="card obj-item">
+        <div class="obj-num">1</div>
+        <div>
+          <h4>Diagnosticar, de forma participativa, as necessidades relacionadas à inclusão e transformação digital dos públicos atendidos</h4>
+          <div class="obj-acts">
+            <span>Organização e planejamento anual</span>
+            <span>Divulgação e aproximação com parceiros</span>
+            <span>Reuniões, entrevistas e rodas de conversa</span>
+          </div>
+        </div>
+      </div>
+      <div class="card obj-item">
+        <div class="obj-num">2</div>
+        <div>
+          <h4>Promover ações de formação e capacitação tecnológica junto à comunidade</h4>
+          <div class="obj-acts">
+            <span>Organização de oficinas, cursos e mentorias</span>
+            <span>Apostilas, vídeos e conteúdos educativos</span>
+            <span>Execução das atividades formativas</span>
+          </div>
+        </div>
+      </div>
+      <div class="card obj-item">
+        <div class="obj-num">3</div>
+        <div>
+          <h4>Desenvolver, de forma colaborativa, soluções computacionais e tecnologias sociais para apoiar a transformação digital da comunidade</h4>
+          <div class="obj-acts">
+            <span>Definição conjunta das soluções</span>
+            <span>Desenvolvimento participativo de protótipos</span>
+            <span>Testes, melhorias e devolutivas</span>
+          </div>
+        </div>
+      </div>
+      <div class="card obj-item">
+        <div class="obj-num">4</div>
+        <div>
+          <h4>Sistematizar, divulgar e avaliar os resultados das ações extensionistas</h4>
+          <div class="obj-acts">
+            <span>Documentação e indicadores</span>
+            <span>Divulgação científica e mídias digitais</span>
+            <span>Avaliação e relatório final</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head reveal" style="margin-top:var(--space-6)">
+      <span class="eyebrow">Alinhamento global</span>
+      <h2>Objetivos de Desenvolvimento Sustentável (ONU)</h2>
+    </div>
+    <div class="ods-grid reveal">
+      <div class="ods-card ods-4"><span class="ods-num">04</span><span>Educação de Qualidade</span></div>
+      <div class="ods-card ods-8"><span class="ods-num">08</span><span>Trabalho Decente e Crescimento Econômico</span></div>
+      <div class="ods-card ods-9"><span class="ods-num">09</span><span>Indústria, Inovação e Infraestrutura</span></div>
+      <div class="ods-card ods-11"><span class="ods-num">11</span><span>Cidades e Comunidades Sustentáveis</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     METODOLOGIA
+     ========================================================================== -->
+<section class="section section--alt" id="metodologia">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Metodologia</span>
+      <h2>Um ciclo contínuo, participativo e colaborativo</h2>
+      <p>O projeto é desenvolvido em ciclos contínuos, priorizando a interação dialógica entre universidade e comunidade — e recusando o modelo padrão de prestação de serviços.</p>
+    </div>
+
+    <div class="cycle-wrap reveal">
+      <div class="card cycle-step">
+        <div class="step-index">1</div>
+        <div class="icon-tile"><svg class="icon"><use href="#icon-megaphone"/></svg></div>
+        <h4>Conhecimento &amp; Mobilização</h4>
+        <p>Divulgação do projeto e aproximação com escolas, órgãos públicos, empresas, ONGs e associações.</p>
+      </div>
+      <div class="card cycle-step">
+        <div class="step-index">2</div>
+        <div class="icon-tile"><svg class="icon"><use href="#icon-listen"/></svg></div>
+        <h4>Diagnóstico Participativo</h4>
+        <p>Reuniões, entrevistas, questionários, oficinas de escuta e visitas técnicas para priorizar necessidades.</p>
+      </div>
+      <div class="card cycle-step">
+        <div class="step-index">3</div>
+        <div class="icon-tile"><svg class="icon"><use href="#icon-puzzle"/></svg></div>
+        <h4>Planejamento das Soluções</h4>
+        <p>Formação de equipes, cronograma, curadoria metodológica junto ao PIXEL e definição de resultados esperados.</p>
+      </div>
+      <div class="card cycle-step">
+        <div class="step-index">4</div>
+        <div class="icon-tile"><svg class="icon"><use href="#icon-gear-check"/></svg></div>
+        <h4>Execução das Ações</h4>
+        <p>Capacitação, inclusão digital, desenvolvimento de soluções e produção de conteúdo — 100% gratuitos.</p>
+      </div>
+      <div class="card cycle-step">
+        <div class="step-index">5</div>
+        <div class="icon-tile"><svg class="icon"><use href="#icon-chart-up"/></svg></div>
+        <h4>Entrega &amp; Avaliação</h4>
+        <p>Apresentação das soluções, testes, ajustes, coleta de feedback e registro dos resultados com a comunidade.</p>
+      </div>
+    </div>
+
+    <p class="methodology-note reveal">"Metodologia pautada na interação dialógica e na recusa do modelo padrão de prestação de serviços."</p>
+
+    <div class="section-head reveal" style="margin-top:var(--space-6)">
+      <span class="eyebrow">Áreas de atuação</span>
+      <h2>O que acontece na etapa de execução</h2>
+    </div>
+    <div class="areas-grid reveal">
+      <div class="card area-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-cap"/></svg></div>
+        <h4>Capacitação</h4>
+        <ul>
+          <li><svg><use href="#icon-check"/></svg> Oficinas</li>
+          <li><svg><use href="#icon-check"/></svg> Minicursos</li>
+          <li><svg><use href="#icon-check"/></svg> Mentorias</li>
+          <li><svg><use href="#icon-check"/></svg> Treinamentos</li>
+        </ul>
+      </div>
+      <div class="card area-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-wifi-book"/></svg></div>
+        <h4>Inclusão Digital</h4>
+        <ul>
+          <li><svg><use href="#icon-check"/></svg> Educação tecnológica</li>
+          <li><svg><use href="#icon-check"/></svg> Cidadania digital</li>
+          <li><svg><use href="#icon-check"/></svg> Alfabetização digital</li>
+        </ul>
+      </div>
+      <div class="card area-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-code"/></svg></div>
+        <h4>Desenvolvimento de Soluções</h4>
+        <ul>
+          <li><svg><use href="#icon-check"/></svg> Sistemas, sites e apps</li>
+          <li><svg><use href="#icon-check"/></svg> Automação e IA</li>
+          <li><svg><use href="#icon-check"/></svg> IoT, visão computacional</li>
+          <li><svg><use href="#icon-check"/></svg> Segurança da informação</li>
+        </ul>
+      </div>
+      <div class="card area-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-image"/></svg></div>
+        <h4>Produção de Conteúdo</h4>
+        <ul>
+          <li><svg><use href="#icon-check"/></svg> Cartilhas e guias</li>
+          <li><svg><use href="#icon-check"/></svg> Vídeos e tutoriais</li>
+          <li><svg><use href="#icon-check"/></svg> Materiais didáticos</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     CRONOGRAMA
+     ========================================================================== -->
+<section class="section" id="cronograma">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Cronograma</span>
+      <h2>Agosto de 2026 a agosto de 2027</h2>
+      <p>Quatro frentes conduzidas em paralelo ao longo dos doze meses de execução do projeto.</p>
+    </div>
+
+    <div class="timeline-scroll reveal">
+      <div class="timeline">
+        <div class="timeline-axis">
+          <span>Ago 26</span><span>Set</span><span>Out</span><span>Nov</span><span>Dez</span><span>Jan 27</span><span>Fev</span><span>Mar</span><span>Abr</span><span>Mai</span><span>Jun</span><span>Jul</span><span>Ago 27</span>
+        </div>
+        <div class="timeline-rows">
+          <div class="timeline-row">
+            <span class="row-label">Diagnóstico Participativo</span>
+            <div class="timeline-track">
+              <div class="timeline-bar" style="left:0%;width:23%">Mobilização, entrevistas, escuta ativa</div>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <span class="row-label">Ações de Formação</span>
+            <div class="timeline-track">
+              <div class="timeline-bar gold" style="left:15%;width:69%">Conteúdos e execução de oficinas</div>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <span class="row-label">Desenvolvimento de Soluções</span>
+            <div class="timeline-track">
+              <div class="timeline-bar" style="left:23%;width:69%">Criação colaborativa, testes, devolutivas</div>
+            </div>
+          </div>
+          <div class="timeline-row">
+            <span class="row-label">Sistematização &amp; Avaliação</span>
+            <div class="timeline-track">
+              <div class="timeline-bar gold" style="left:0%;width:100%">Documentação contínua, divulgação, relatório final</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     PÚBLICO & ALCANCE
+     ========================================================================== -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Alcance e objetivos estratégicos</span>
+      <h2>Quem o projeto pretende atender</h2>
+    </div>
+    <div class="reach-wrap reveal">
+      <div class="reach-col">
+        <div class="card reach-item">
+          <div class="icon-tile"><svg class="icon"><use href="#icon-school"/></svg></div>
+          <div><strong>Organizações sociais e associações comunitárias</strong><span>Público prioritário</span></div>
+        </div>
+        <div class="card reach-item">
+          <div class="icon-tile"><svg class="icon"><use href="#icon-building-2"/></svg></div>
+          <div><strong>Escolas e instituições públicas</strong><span>Público prioritário</span></div>
+        </div>
+        <div class="card reach-item">
+          <div class="icon-tile"><svg class="icon"><use href="#icon-briefcase"/></svg></div>
+          <div><strong>Pequenos empreendedores</strong><span>Público prioritário</span></div>
+        </div>
+      </div>
+      <div class="reach-center">
+        <div><strong>500</strong><span>pessoas alcançadas (público estimado)</span></div>
+      </div>
+      <div class="reach-col">
+        <div class="card reach-item right">
+          <div class="icon-tile gold"><svg class="icon"><use href="#icon-shield-check"/></svg></div>
+          <div><strong>Fortalecimento da cidadania digital</strong><span>Objetivo estratégico</span></div>
+        </div>
+        <div class="card reach-item right">
+          <div class="icon-tile gold"><svg class="icon"><use href="#icon-brain"/></svg></div>
+          <div><strong>Autonomia tecnológica</strong><span>Objetivo estratégico</span></div>
+        </div>
+        <div class="card reach-item right">
+          <div class="icon-tile gold"><svg class="icon"><use href="#icon-handshake"/></svg></div>
+          <div><strong>Inclusão social</strong><span>Objetivo estratégico</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     IMPACTO / BENEFÍCIOS
+     ========================================================================== -->
+<section class="section" id="impacto">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Impacto esperado</span>
+      <h2>Benefícios para quem participa</h2>
+    </div>
+    <div class="impact-grid reveal">
+      <div class="card impact-card">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-family"/></svg></div>
+        <h4>Para a Comunidade</h4>
+        <p>Acesso democratizado ao conhecimento tecnológico, soluções construídas sob medida para demandas reais e autonomia digital ampliada.</p>
+      </div>
+      <div class="card impact-card">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-student"/></svg></div>
+        <h4>Para os Estudantes</h4>
+        <p>Formação prática em cenários reais, fortalecimento da cidadania e estímulo a processos de inovação social.</p>
+      </div>
+      <div class="card impact-card">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-columns"/></svg></div>
+        <h4>Para a Universidade</h4>
+        <p>Ampliação da integração universidade-sociedade e fortalecimento da atuação extensionista do curso de Ciência da Computação.</p>
+      </div>
+    </div>
+
+    <div class="section-head reveal" style="margin-top:var(--space-6)">
+      <span class="eyebrow">Princípios do LIAC</span>
+      <h2>O que orienta cada ação</h2>
+    </div>
+    <div class="principles-grid reveal">
+      <div class="card principle-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-handshake"/></svg></div>
+        <p>Interação dialógica com a comunidade</p>
+      </div>
+      <div class="card principle-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-wifi-book"/></svg></div>
+        <p>Inclusão e transformação digital</p>
+      </div>
+      <div class="card principle-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-network"/></svg></div>
+        <p>Inovação com propósito social</p>
+      </div>
+      <div class="card principle-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-cap"/></svg></div>
+        <p>Formação acadêmica e cidadã</p>
+      </div>
+      <div class="card principle-card">
+        <div class="icon-tile gold"><svg class="icon"><use href="#icon-puzzle"/></svg></div>
+        <p>Soluções colaborativas e sustentáveis</p>
+      </div>
+    </div>
+
+    <div class="recognition reveal" style="margin-top:var(--space-6)">
+      <div class="medal"><strong>9.1</strong><span>Nota de avaliação</span></div>
+      <div>
+        <blockquote>"Parecer <strong>FAVORÁVEL</strong>. Atendimento às demandas da sociedade e escuta ativa presentes metodologicamente, com perfil extensionista de formação discente, dissociado do modelo de prestação de serviços."</blockquote>
+        <footer>Avaliação da proposta pela UNEMAT · Situação: Realizada</footer>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     EQUIPE & CONTATO
+     ========================================================================== -->
+<section class="section section--alt" id="equipe">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Equipe</span>
+      <h2>Conectando o conhecimento acadêmico à transformação social</h2>
+    </div>
+    <div class="team-grid reveal">
+      <div class="card team-card">
+        <div class="avatar">JS</div>
+        <div>
+          <h4>Juvenal Silva Neto</h4>
+          <span class="role">Coordenador</span>
+          <p class="unit">Docente · AIA-FALECT/UNEMAT</p>
+          <a class="email" href="mailto:juvenalneto@unemat.br"><svg class="icon" style="width:15px;height:15px"><use href="#icon-mail"/></svg> juvenalneto@unemat.br</a>
+        </div>
+      </div>
+      <div class="card team-card">
+        <div class="avatar">CG</div>
+        <div>
+          <h4>Carlos Alex Sander Juvencio Gulo</h4>
+          <span class="role">Membro da equipe</span>
+          <p class="unit">Docente · AIA-FALECT/UNEMAT</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-cta reveal">
+      <p>Quer levar o Projeto LIAC até sua escola, associação ou organização?</p>
+      <a href="mailto:juvenalneto@unemat.br" class="btn btn-primary"><svg class="icon"><use href="#icon-mail"/></svg> Entrar em contato</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
+     DOCUMENTOS
+     ========================================================================== -->
+<section class="section" id="documentos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Documentos</span>
+      <h2>Fontes oficiais do projeto</h2>
+      <p>Todo o conteúdo deste site é baseado nestes materiais, cadastrados no Sistema Integrado de Gestão de Atividades Acadêmicas (SIGAA) da UNEMAT.</p>
+    </div>
+    <div class="doc-grid reveal">
+      <a class="card doc-card" href="projeto_liac.pdf" target="_blank" rel="noopener">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-doc"/></svg></div>
+        <div><h4>Proposta da Ação de Extensão</h4><span>PJ305-2026 · PDF · SIGAA</span></div>
+        <span class="go"><svg><use href="#icon-download"/></svg></span>
+      </a>
+      <a class="card doc-card" href="apresentacao_liac.pdf" target="_blank" rel="noopener">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-doc"/></svg></div>
+        <div><h4>Apresentação executiva</h4><span>Slides · PDF</span></div>
+        <span class="go"><svg><use href="#icon-download"/></svg></span>
+      </a>
+      <a class="card doc-card" href="mapamental_liac.png" target="_blank" rel="noopener">
+        <div class="icon-tile"><svg class="icon"><use href="#icon-image"/></svg></div>
+        <div><h4>Mapa mental das atividades</h4><span>Imagem · PNG</span></div>
+        <span class="go"><svg><use href="#icon-download"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ==========================================================================
+     FOOTER
+     ========================================================================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark"><svg class="icon" style="width:22px;height:22px"><use href="#icon-network"/></svg></span>
+          <span class="brand-text"><strong>Projeto LIAC</strong></span>
+        </a>
+        <p>Plataforma Extensionista de Soluções Computacionais e Transformação Digital, vinculada ao PIXEL — Laboratório de Inovação em Inteligência Artificial e Computação Aplicada da UNEMAT.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Projeto</h5>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#ecossistema">Ecossistema</a></li>
+          <li><a href="#metodologia">Metodologia</a></li>
+          <li><a href="#cronograma">Cronograma</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Laboratórios</h5>
+        <ul>
+          <li>LIAC · Campus de Alto Araguaia - MT</li>
+          <li>PIXEL · Núcleo Pedagógico de Rondonópolis - MT</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="mailto:juvenalneto@unemat.br">juvenalneto@unemat.br</a></li>
+          <li><a href="projeto_liac.pdf" target="_blank" rel="noopener">Proposta completa (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Projeto LIAC · UNEMAT — Universidade do Estado de Mato Grosso Carlos Alberto Reyes Maldonado</span>
+      <span>Ação de Extensão PJ305-2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

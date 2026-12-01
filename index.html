@@ -5,10 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projeto LIAC — Plataforma Extensionista de Soluções Computacionais e Transformação Digital</title>
 <meta name="description" content="Projeto LIAC (UNEMAT): ação de extensão vinculada ao PIXEL que promove inclusão digital, capacitação tecnológica e desenvolvimento colaborativo de soluções computacionais para a comunidade de Alto Araguaia e Rondonópolis - MT.">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo/favicon-liac.png" type="image/png">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="assets/css/style.css">
 
 <!-- Open Graph -->
@@ -17,6 +15,7 @@
 <meta property="og:type" content="website">
 </head>
 <body>
+<a class="skip" href="#top">Pular para o conteúdo</a>
 
 <!-- ==========================================================================
      Sprite de ícones SVG (uso interno via <use xlink:href="#icon-...">)
@@ -67,26 +66,19 @@
 <header class="site-header">
   <div class="container">
     <a href="#top" class="brand">
-      <span class="brand-mark"><svg class="icon" style="width:22px;height:22px"><use href="#icon-network"/></svg></span>
-      <span class="brand-text">
-        <strong>Projeto LIAC</strong>
-        <span>Extensão · UNEMAT</span>
-      </span>
+      <img class="brand-logo logo-claro" src="assets/img/logo/logo-liac.png" alt="LIAC — Laboratório de Inovação e Aplicações Computacionais" width="390" height="113"><img class="brand-logo logo-escuro" src="assets/img/logo/logo-liac-claro.png" alt="LIAC — Laboratório de Inovação e Aplicações Computacionais" width="390" height="113">
+      <span class="brand-text"><strong>Projeto LIAC</strong><span>Extensão · UNEMAT</span></span>
     </a>
     <nav class="nav-links" aria-label="Navegação principal">
       <a href="#sobre">Sobre</a>
-      <a href="#ecossistema">Ecossistema</a>
       <a href="#metodologia">Metodologia</a>
       <a href="#cronograma">Cronograma</a>
-      <a href="#impacto">Impacto</a>
       <a href="#equipe">Equipe</a>
       <a href="#documentos">Documentos</a>
+      <a href="projetos.html" class="nav-destaque">Projetos LIAC</a>
     </nav>
     <div class="nav-cta">
-      <a href="proposta-ace.html" class="btn btn-outline">Propor uma ACE</a>
-      <a href="projeto_liac.pdf" class="btn btn-primary" target="_blank" rel="noopener">
-        <svg class="icon"><use href="#icon-doc"/></svg> Proposta completa
-      </a>
+      <a href="proposta-ace.html" class="btn btn-primary">Propor uma ACE</a>
     </div>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
       <svg><use href="#icon-menu"/></svg>
@@ -97,12 +89,11 @@
 <div class="mobile-menu" id="mobileMenu">
   <div class="mobile-menu-top">
     <a href="#top" class="brand">
-      <span class="brand-mark"><svg class="icon" style="width:22px;height:22px"><use href="#icon-network"/></svg></span>
-      <span class="brand-text"><strong style="color:#fff">Projeto LIAC</strong></span>
+      <img class="brand-logo logo-claro" src="assets/img/logo/logo-liac.png" alt="LIAC" width="390" height="113"><img class="brand-logo logo-escuro" src="assets/img/logo/logo-liac-claro.png" alt="LIAC" width="390" height="113">
     </a>
     <button class="mobile-menu-close" id="mobileClose" aria-label="Fechar menu"><svg><use href="#icon-close"/></svg></button>
   </div>
-  <nav>
+  <nav aria-label="Navegação principal (celular)">
     <a href="#sobre">Sobre</a>
     <a href="#ecossistema">Ecossistema</a>
     <a href="#metodologia">Metodologia</a>
@@ -110,9 +101,9 @@
     <a href="#impacto">Impacto</a>
     <a href="#equipe">Equipe</a>
     <a href="#documentos">Documentos</a>
+    <a href="projetos.html">Projetos LIAC</a>
   </nav>
-  <a href="proposta-ace.html" class="btn btn-outline" style="margin-top:var(--space-2)">Propor uma ACE</a>
-  <a href="projeto_liac.pdf" class="btn btn-primary" target="_blank" rel="noopener">Ver proposta completa</a>
+  <a href="proposta-ace.html" class="btn btn-primary">Propor uma ACE</a>
 </div>
 
 <main id="top">
@@ -132,8 +123,8 @@
       <p class="hero-lead">O Projeto LIAC é a vertente extensionista do PIXEL — Laboratório de Inovação em Inteligência Artificial e Computação Aplicada da UNEMAT — dedicada a aproximar universidade e comunidade por meio de inclusão digital, capacitação tecnológica e desenvolvimento colaborativo de soluções computacionais.</p>
       <div class="hero-actions">
         <a href="#sobre" class="btn btn-primary"><svg class="icon"><use href="#icon-arrow-right"/></svg> Conhecer o projeto</a>
+        <a href="projetos.html" class="btn btn-ghost">Ver projetos dos estudantes</a>
         <a href="apresentacao_liac.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Ver apresentação</a>
-        <a href="proposta-ace.html" class="btn btn-ghost">Sou discente · Propor uma ACE</a>
       </div>
       <div class="hero-meta">
         <div><strong>500</strong><span>pessoas estimadas</span></div>
@@ -141,46 +132,8 @@
         <div><strong>15</strong><span>vagas para discentes</span></div>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 400 400" fill="none">
-        <defs>
-          <linearGradient id="gradLine" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#dcb35c"/>
-            <stop offset="1" stop-color="#1a4d82"/>
-          </linearGradient>
-        </defs>
-        <g stroke="url(#gradLine)" stroke-width="1.4" opacity="0.85">
-          <line x1="200" y1="40" x2="80" y2="140"/>
-          <line x1="200" y1="40" x2="320" y2="140"/>
-          <line x1="200" y1="40" x2="200" y2="200"/>
-          <line x1="80" y1="140" x2="200" y2="200"/>
-          <line x1="320" y1="140" x2="200" y2="200"/>
-          <line x1="80" y1="140" x2="60" y2="260"/>
-          <line x1="320" y1="140" x2="340" y2="260"/>
-          <line x1="200" y1="200" x2="130" y2="290"/>
-          <line x1="200" y1="200" x2="270" y2="290"/>
-          <line x1="60" y1="260" x2="130" y2="290"/>
-          <line x1="340" y1="260" x2="270" y2="290"/>
-          <line x1="130" y1="290" x2="200" y2="360"/>
-          <line x1="270" y1="290" x2="200" y2="360"/>
-          <line x1="80" y1="140" x2="320" y2="140"/>
-          <line x1="60" y1="260" x2="340" y2="260"/>
-        </g>
-        <g fill="#f5f7fa">
-          <circle cx="200" cy="40" r="6"/>
-          <circle cx="80" cy="140" r="5"/>
-          <circle cx="320" cy="140" r="5"/>
-          <circle cx="200" cy="200" r="7"/>
-          <circle cx="60" cy="260" r="4.5"/>
-          <circle cx="340" cy="260" r="4.5"/>
-          <circle cx="130" cy="290" r="5"/>
-          <circle cx="270" cy="290" r="5"/>
-          <circle cx="200" cy="360" r="6"/>
-        </g>
-        <g fill="#dcb35c">
-          <circle cx="200" cy="200" r="3.2"/>
-        </g>
-      </svg>
+    <div class="hero-art">
+      <img class="logo-claro" src="assets/img/logo/logo-liac-vertical.png" alt="Logo do LIAC — Laboratório de Inovação e Aplicações Computacionais" width="390" height="480"><img class="logo-escuro" src="assets/img/logo/logo-liac-vertical-claro.png" alt="Logo do LIAC — Laboratório de Inovação e Aplicações Computacionais" width="390" height="480">
     </div>
   </div>
 </section>
@@ -193,7 +146,7 @@
     <div class="about-grid">
       <div class="reveal">
         <span class="eyebrow">Sobre o projeto</span>
-        <h2 style="font-size:clamp(1.6rem,3vw,2.1rem);color:var(--navy-900);margin-bottom:1rem;">Democratizar o conhecimento tecnológico é papel da universidade pública</h2>
+        <h2>Democratizar o conhecimento tecnológico é papel da universidade pública</h2>
         <div class="about-copy">
           <p class="lead">A transformação digital vem modificando profundamente as relações sociais, econômicas, educacionais e institucionais — mas uma parcela significativa da população ainda enfrenta dificuldades de acesso à informação, inclusão digital e aproveitamento das oportunidades da economia digital.</p>
           <p>Nesse contexto, as universidades públicas possuem papel fundamental na democratização do conhecimento científico e tecnológico, atuando como agentes de desenvolvimento social e regional. O Projeto LIAC surge como iniciativa vinculada ao PIXEL, buscando transformar conhecimentos produzidos no ambiente acadêmico em ações extensionistas voltadas ao fortalecimento da cidadania digital, da autonomia tecnológica e da inclusão social.</p>
@@ -236,7 +189,7 @@
 
     <div class="eco-triad reveal">
       <div class="eco-col navy">
-        <svg class="eco-col-icon icon" style="color:#dcb35c"><use href="#icon-network"/></svg>
+        <svg class="eco-col-icon icon"><use href="#icon-network"/></svg>
         <h3>Transformação Digital</h3>
         <ul>
           <li><svg><use href="#icon-check"/></svg> Novas competências exigidas</li>
@@ -245,12 +198,12 @@
         </ul>
       </div>
       <div class="eco-col center">
-        <svg class="eco-col-icon icon" style="color:var(--navy-800)"><use href="#icon-cogs"/></svg>
+        <svg class="eco-col-icon icon"><use href="#icon-cogs"/></svg>
         <h3>A Universidade</h3>
-        <p style="font-size:0.92rem;color:var(--ink-700)">Agente de desenvolvimento social focada na democratização do conhecimento científico e tecnológico.</p>
+        <p>Agente de desenvolvimento social focada na democratização do conhecimento científico e tecnológico.</p>
       </div>
       <div class="eco-col light">
-        <svg class="eco-col-icon icon" style="color:var(--navy-700)"><use href="#icon-link-broken"/></svg>
+        <svg class="eco-col-icon icon"><use href="#icon-link-broken"/></svg>
         <h3>Gap de Acesso</h3>
         <ul>
           <li><svg><use href="#icon-check"/></svg> Dificuldade de acesso à informação</li>
@@ -284,7 +237,7 @@
       </div>
       <div class="flow-arrow" aria-hidden="true">
         <svg class="icon" style="stroke-width:1.4"><use href="#icon-arrow-right"/></svg>
-        <div style="text-align:center;font-size:0.78rem;font-weight:700;color:var(--navy-700);margin-top:0.3rem">Compartilhamento<br>de saberes</div>
+        <div class="flow-arrow-label">Compartilhamento<br>de saberes</div>
       </div>
       <div class="card flow-node dest">
         <div class="icon-tile gold"><svg class="icon"><use href="#icon-handshake"/></svg></div>
@@ -297,16 +250,16 @@
     <div class="venn-wrap">
       <div class="venn reveal">
         <svg viewBox="0 0 300 260" aria-hidden="true">
-          <circle cx="120" cy="100" r="85" fill="#2563a3" opacity="0.55"/>
-          <circle cx="180" cy="100" r="85" fill="#94a3b8" opacity="0.5"/>
-          <circle cx="150" cy="165" r="85" fill="#64748b" opacity="0.45"/>
-          <text x="75" y="75" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0a1f35">Extensão</text>
-          <text x="190" y="75" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0a1f35">Pesquisa</text>
-          <text x="115" y="225" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#fff">Ensino</text>
+          <circle cx="120" cy="100" r="85" fill="#016283" opacity="0.30"/>
+          <circle cx="180" cy="100" r="85" fill="#37d781" opacity="0.32"/>
+          <circle cx="150" cy="165" r="85" fill="#01a09e" opacity="0.28"/>
+          <text x="62" y="75">Extensão</text>
+          <text x="186" y="75">Pesquisa</text>
+          <text x="124" y="222">Ensino</text>
         </svg>
       </div>
       <div class="card venn-callout reveal">
-        <span class="eyebrow" style="margin-bottom:0.5rem">Indissociabilidade</span>
+        <span class="eyebrow">Indissociabilidade</span>
         <h4>Extensão, pesquisa e ensino, juntos</h4>
         <p><strong>Extensão</strong> — Projeto LIAC, intervenção social e construção compartilhada. <strong>Pesquisa</strong> — base científica e tecnológica do PIXEL. <strong>Ensino</strong> — 15 vagas para discentes em creditação.</p>
         <p style="margin-top:0.6rem">Juntas, formam a base para a formação cidadã e a prática profissional dos estudantes do Bacharelado em Ciência da Computação, por meio da interação dialógica com a sociedade.</p>
@@ -638,6 +591,28 @@
 </section>
 
 <!-- ==========================================================================
+     PROJETOS LIAC (produções dos estudantes — página projetos.html)
+     ========================================================================== -->
+<section class="section" id="projetos-liac" style="padding-top:0">
+  <div class="container">
+    <div class="card showcase reveal">
+      <div>
+        <span class="eyebrow">Projetos LIAC</span>
+        <h2>O que os estudantes já entregaram à comunidade</h2>
+        <p>Sites, sistemas e portfólios desenvolvidos por acadêmicos de Ciência da Computação junto a parceiros da comunidade, no âmbito do Projeto LIAC. Cada projeto traz o objetivo, a duração, o que foi entregue e o depoimento de quem fez.</p>
+        <a href="projetos.html" class="btn btn-primary"><svg class="icon"><use href="#icon-arrow-right"/></svg> Ver os Projetos LIAC</a>
+        <p class="credit">Página organizada por Elen Carla Abreu dos Santos, estagiária do LIAC.</p>
+      </div>
+      <div class="showcase-thumbs" aria-hidden="true">
+        <img src="assets/img/projetos/agrocampo-projeto.jpg" alt="" loading="lazy">
+        <img src="assets/img/projetos/refrigeratto-projeto.jpg" alt="" loading="lazy">
+        <img src="assets/img/projetos/atlas-atelier-projeto.jpg" alt="" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================================
      EQUIPE & CONTATO
      ========================================================================== -->
 <section class="section section--alt" id="equipe">
@@ -654,6 +629,7 @@
           <span class="role">Coordenador</span>
           <p class="unit">Docente · AIA-FALECT/UNEMAT</p>
           <a class="email" href="mailto:juvenalneto@unemat.br"><svg class="icon" style="width:15px;height:15px"><use href="#icon-mail"/></svg> juvenalneto@unemat.br</a>
+          <a class="email" href="https://juvsnt.github.io/aulas/" target="_blank" rel="noopener"><svg class="icon" style="width:15px;height:15px"><use href="#icon-external"/></svg> juvsnt.github.io/aulas<span class="sr-only"> (abre em nova aba)</span></a>
         </div>
       </div>
       <div class="card team-card">
@@ -662,6 +638,8 @@
           <h4>Carlos Alex Sander Juvencio Gulo</h4>
           <span class="role">Membro da equipe</span>
           <p class="unit">Docente · AIA-FALECT/UNEMAT</p>
+          <a class="email" href="mailto:sander@unemat.br"><svg class="icon" style="width:15px;height:15px"><use href="#icon-mail"/></svg> sander@unemat.br</a>
+          <a class="email" href="https://computacaounemat.github.io/" target="_blank" rel="noopener"><svg class="icon" style="width:15px;height:15px"><use href="#icon-external"/></svg> computacaounemat.github.io<span class="sr-only"> (abre em nova aba)</span></a>
         </div>
       </div>
     </div>
@@ -713,8 +691,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="#top" class="brand">
-          <span class="brand-mark"><svg class="icon" style="width:22px;height:22px"><use href="#icon-network"/></svg></span>
-          <span class="brand-text"><strong>Projeto LIAC</strong></span>
+          <img class="brand-logo logo-claro" src="assets/img/logo/logo-liac-completo.png" alt="LIAC — Laboratório de Inovação e Aplicações Computacionais" width="520" height="151"><img class="brand-logo logo-escuro" src="assets/img/logo/logo-liac-completo-claro.png" alt="LIAC — Laboratório de Inovação e Aplicações Computacionais" width="520" height="151">
         </a>
         <p>Plataforma Extensionista de Soluções Computacionais e Transformação Digital, vinculada ao PIXEL — Laboratório de Inovação em Inteligência Artificial e Computação Aplicada da UNEMAT.</p>
       </div>
@@ -725,6 +702,7 @@
           <li><a href="#ecossistema">Ecossistema</a></li>
           <li><a href="#metodologia">Metodologia</a></li>
           <li><a href="#cronograma">Cronograma</a></li>
+          <li><a href="projetos.html">Projetos LIAC</a></li>
         </ul>
       </div>
       <div class="footer-col">

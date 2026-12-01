@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projetos LIAC — produções dos estudantes · Projeto LIAC</title>
+<meta name="description" content="Projetos de extensão desenvolvidos por estudantes de Ciência da Computação da UNEMAT junto à comunidade, no âmbito do Projeto LIAC.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/logo/favicon-liac.png" type="image/png">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/projetos.css">
+</head>
+<body>
+<a class="skip" href="#projetos">Pular para os projetos</a>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <defs>
+    <symbol id="icon-network" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="5" cy="14" r="2"/><circle cx="19" cy="14" r="2"/><circle cx="12" cy="21" r="1.6"/><path d="M12 6v3M6.6 12.6 10.3 9M17.4 12.6 13.7 9M6.5 15.6 10.8 19.6M17.5 15.6 13.2 19.6"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15.5M14 6l6 6-6 6"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><path d="M9 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M14 4h6v6M20 4 10 14"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img class="brand-logo logo-claro" src="assets/img/logo/logo-liac.png" alt="LIAC — Laboratório de Inovação e Aplicações Computacionais" width="390" height="113"><img class="brand-logo logo-escuro" src="assets/img/logo/logo-liac-claro.png" alt="LIAC — Laboratório de Inovação e Aplicações Computacionais" width="390" height="113">
+      <span class="brand-text"><strong>Projeto LIAC</strong><span>Extensão · UNEMAT</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="index.html#sobre">Sobre</a>
+      <a href="index.html#metodologia">Metodologia</a>
+      <a href="index.html#cronograma">Cronograma</a>
+      <a href="index.html#equipe">Equipe</a>
+      <a href="index.html#documentos">Documentos</a>
+      <a href="projetos.html" class="nav-destaque" aria-current="page">Projetos LIAC</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="proposta-ace.html" class="btn btn-primary">Propor uma ACE</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <svg><use href="#icon-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <a href="index.html" class="brand">
+      <img class="brand-logo logo-claro" src="assets/img/logo/logo-liac.png" alt="LIAC" width="390" height="113"><img class="brand-logo logo-escuro" src="assets/img/logo/logo-liac-claro.png" alt="LIAC" width="390" height="113">
+    </a>
+    <button class="mobile-menu-close" id="mobileClose" aria-label="Fechar menu"><svg><use href="#icon-close"/></svg></button>
+  </div>
+  <nav aria-label="Navegação principal (celular)">
+    <a href="index.html">Início</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#metodologia">Metodologia</a>
+    <a href="index.html#cronograma">Cronograma</a>
+    <a href="index.html#equipe">Equipe</a>
+    <a href="index.html#documentos">Documentos</a>
+    <a href="projetos.html" aria-current="page">Projetos LIAC</a>
+  </nav>
+  <a href="proposta-ace.html" class="btn btn-primary">Propor uma ACE</a>
+</div>
+
+<main id="top">
+
+<section class="hero hero--compacto">
+  <div class="container">
+    <div>
+      <span class="eyebrow eyebrow--claro">Projetos LIAC</span>
+      <h1>Projetos da <em>turma</em></h1>
+      <p class="hero-lead">Conheça os projetos de extensão desenvolvidos pelos estudantes de Ciência da Computação junto à comunidade: o que cada projeto era, quanto tempo durou, qual era o objetivo e o que foi entregue.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--projetos" id="projetos" aria-labelledby="titulo-projetos">
+  <div class="container">
+    <h2 id="titulo-projetos" class="sr-only">Lista de projetos</h2>
+    <div class="busca">
+      <label class="busca-campo">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+        <span class="sr-only">Buscar projetos</span>
+        <input id="q" type="search" placeholder="Buscar por projeto, aluno ou tema" autocomplete="off">
+      </label>
+      <div class="busca-linha">
+        <div class="chips" id="chips" role="group" aria-label="Filtrar por tipo"></div>
+        <small id="cont" aria-live="polite"></small>
+      </div>
+    </div>
+    <ul class="projetos-grid" id="cards"></ul>
+    <p id="vazio" class="vazio" hidden>Nenhum projeto encontrado. Tente outra palavra ou escolha “Todos”.</p>
+  </div>
+</section>
+
+<section class="section section--alt" id="sobre-pagina">
+  <div class="container">
+    <div class="sobre-pagina">
+      <span class="eyebrow">Sobre esta página</span>
+      <h2>Uma vitrine das produções do LIAC</h2>
+      <p>Esta página foi construída por <strong>Elen Carla Abreu dos Santos</strong>, acadêmica de Ciência da Computação da UNEMAT – Câmpus de Alto Araguaia, como atividade do Estágio Supervisionado I no LIAC, sob supervisão do Prof. Me. Juvenal Silva Neto.</p>
+      <p>Seu objetivo é divulgar, de forma clara e acessível, os projetos de extensão desenvolvidos pelos estudantes junto à comunidade.</p>
+      <p>Aqui ficam apenas resumos. Os documentos completos são de uso interno e não são publicados, para preservar dados sensíveis das parcerias.</p>
+      <p class="sobre-contato"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg> Elen Carla Abreu dos Santos · <a href="mailto:carla.santos1@unemat.br">carla.santos1@unemat.br</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img class="brand-logo logo-claro" src="assets/img/logo/logo-liac-completo.png" alt="LIAC — Laboratório de Inovação e Aplicações Computacionais" width="520" height="151"><img class="brand-logo logo-escuro" src="assets/img/logo/logo-liac-completo-claro.png" alt="LIAC — Laboratório de Inovação e Aplicações Computacionais" width="520" height="151">
+        </a>
+        <p>Plataforma Extensionista de Soluções Computacionais e Transformação Digital, vinculada ao PIXEL — Laboratório de Inovação em Inteligência Artificial e Computação Aplicada da UNEMAT.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Projeto</h5>
+        <ul>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a href="index.html#metodologia">Metodologia</a></li>
+          <li><a href="index.html#cronograma">Cronograma</a></li>
+          <li><a href="projetos.html">Projetos LIAC</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Laboratórios</h5>
+        <ul>
+          <li>LIAC · Campus de Alto Araguaia - MT</li>
+          <li>PIXEL · Núcleo Pedagógico de Rondonópolis - MT</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="mailto:juvenalneto@unemat.br">juvenalneto@unemat.br</a></li>
+          <li><a href="proposta-ace.html">Propor uma ACE individual</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Projeto LIAC · UNEMAT — Universidade do Estado de Mato Grosso Carlos Alberto Reyes Maldonado</span>
+      <span>Ação de Extensão PJ305-2026</span>
+    </div>
+  </div>
+</footer>
+
+<dialog id="dlg" class="projeto-dlg" aria-labelledby="dt"><div class="dlg-corpo" id="dc"></div></dialog>
+
+<script>
+/* ===== EDITE AQUI: um objeto por projeto =====
+   foto: foto do aluno (em assets/img/projetos/) | fotoPos: enquadramento da foto
+   image: imagem do projeto | link: endereço online (opcional)
+   depoimento: frase do aluno (aparece só se preenchida) */
+const PROJETOS=[
+ {
+  "titulo": "AgroCampo",
+  "resumo": "Landing page · Tarcisyo",
+  "chamada": "Landing page - Tarcisyo",
+  "sub": "Site institucional para apresentação de serviços e informações.",
+  "autor": "Tarcisyo",
+  "tipo": "Site",
+  "fotoPos": "center 8%",
+  "curso": "Ciência da Computação",
+  "foto": "assets/img/projetos/agrocampo-aluno.jpg",
+  "image": "assets/img/projetos/agrocampo-projeto.jpg",
+  "oque": "Criação da presença digital da AgroCampo, loja agropecuária de Alto Araguaia (MT) com mais de 25 anos de tradição.",
+  "duracao": "40 horas de extensão",
+  "objetivo": "Fortalecer a marca no ambiente digital, transmitindo credibilidade, inovação e proximidade, e facilitar o contato direto com os clientes.",
+  "entregue": [
+   "Landing page one-page, com menu flutuante e rolagem suave",
+   "Versão mobile-first, totalmente responsiva",
+   "Botão flutuante do WhatsApp para pedidos de orçamento",
+   "Rodapé com contatos, horário de funcionamento e Instagram"
+  ],
+  "depoimento": "O projeto foi excelente. Ele proporcionou a oportunidade de aprimorar e reforçar conhecimentos que, quando não são praticados diariamente, acabam caindo em desuso com o tempo.",
+  "depoente": "Tarcisyo"
+ },
+ {
+  "titulo": "RefrigerATTO",
+  "resumo": "Monitoramento de câmaras frias · Heitor",
+  "chamada": "Monitoramento de câmaras frias - Heitor",
+  "sub": "Sistema de monitoramento em tempo real.",
+  "autor": "Heitor Claudino Porto",
+  "tipo": "Sistema",
+  "fotoPos": "center 3%",
+  "curso": "Ciência da Computação",
+  "foto": "assets/img/projetos/refrigeratto-aluno.jpg",
+  "image": "assets/img/projetos/refrigeratto-projeto.jpg",
+  "oque": "Um sistema online para acompanhar as câmaras frias e as máquinas de refrigeração de uma empresa parceira do setor de sementes. Antes, o acompanhamento era um sinótico semanal montado à mão em PowerPoint.",
+  "duracao": "De dezembro/2025 a julho/2026 (8 meses, 140 h de extensão)",
+  "objetivo": "Dar à equipe visibilidade real e histórica sobre a disponibilidade das câmaras frias e reduzir o retrabalho manual.",
+  "entregue": [
+   "Sinótico em tempo real das máquinas, por unidade",
+   "Módulos de disponibilidade, central de alarmes e temperatura e umidade",
+   "Análise por inteligência artificial com sugestões de manutenção preventiva",
+   "Painéis de comunicação e de investigação de quebras"
+  ],
+  "depoimento": "Neste projeto aprendi que um sistema só funciona de verdade quando nasce de quem o usa. Comecei acompanhando como a equipe montava à mão, toda semana, o material para a reunião de manutenção, e fui transformando esse trabalho manual em um sistema online de monitoramento, com visão em tempo real, alarmes, análise de temperatura e apoio de inteligência artificial para prever problemas.\nNo caminho, aprendi a ouvir a equipe, testar com quem está na operação, errar, ajustar e documentar tudo. Também aprendi a lidar com dados reais, que quase nunca chegam organizados, e a cuidar da confidencialidade das informações. Saí do projeto com a certeza de que tecnologia boa é a que resolve o problema de quem está no dia a dia e que as pessoas realmente querem usar.",
+  "depoente": ""
+ },
+ {
+  "titulo": "Atlas ✦ Atelier",
+  "resumo": "Portfólio de ilustrações · Bianka",
+  "chamada": "Portfólio de ilustrações - Bianka",
+  "sub": "Site de portfólio e comissões de ilustrações autorais.",
+  "autor": "Bianka",
+  "tipo": "Site",
+  "fotoPos": "center 8%",
+  "curso": "Ciência da Computação",
+  "foto": "assets/img/projetos/atlas-atelier-aluno.jpg",
+  "image": "assets/img/projetos/atlas-atelier-projeto.jpg",
+  "oque": "Site-portfólio e vitrine de ilustrações autorais da Bianka, com galeria de desenhos à venda e espaço para encomendas personalizadas.",
+  "duracao": "A informar",
+  "objetivo": "Divulgar o trabalho artístico e facilitar que clientes conheçam os estilos, vejam as obras e façam encomendas.",
+  "entregue": [
+   "Página inicial com as obras publicadas",
+   "Galeria de desenhos e vendas",
+   "Página de estilos e comissões, com status das encomendas e opções de valores",
+   "Página Sobre Mim",
+   "Área do artista para publicar obras e gerenciar as comissões"
+  ],
+  "link": "https://atlas-atelier-pi.vercel.app",
+  "depoimento": "",
+  "depoente": ""
+ }
+];
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ini=n=>String(n||'').split(' ').filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
+const cards=document.getElementById('cards'),dlg=document.getElementById('dlg'),dc=document.getElementById('dc');
+const seta='<svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"/></svg>';
+const avatar=(p,cls)=>p.foto
+  ?`<img class="${cls}" src="${esc(p.foto)}" alt="Foto de ${esc(p.autor)}" style="object-position:${esc(p.fotoPos||'center 12%')}" loading="lazy">`
+  :`<span class="${cls} ${cls}--ini" aria-hidden="true">${esc(ini(p.autor))}</span>`;
+
+PROJETOS.forEach((p,i)=>{
+  const li=document.createElement('li');li.className='projeto-card reveal';li.dataset.i=i;
+  li.innerHTML=`<div class="projeto-capa">${p.image?`<img src="${esc(p.image)}" alt="" loading="lazy">`:''}${p.tipo?`<span class="projeto-tipo">${esc(p.tipo)}</span>`:''}</div>
+  <div class="projeto-corpo">
+    ${avatar(p,'projeto-avatar')}
+    <h3>${esc(p.titulo)}</h3>
+    <p class="projeto-sub">${esc(p.sub||p.resumo)}</p>
+    <p class="projeto-autor">${esc(p.autor)} · ${esc(p.curso)}</p>
+    <button class="btn btn-outline" type="button">Ver projeto ${seta}<span class="sr-only">: ${esc(p.titulo)}</span></button>
+  </div>`;
+  li.querySelector('button').addEventListener('click',()=>abrir(i));
+  cards.appendChild(li);
+});
+
+function abrir(i){const p=PROJETOS[i];
+  let h=`<button class="dlg-fechar" type="button" aria-label="Fechar"><svg class="icon"><use href="#icon-close"/></svg></button>
+  ${p.image?`<img class="dlg-capa" src="${esc(p.image)}" alt="Imagem do projeto ${esc(p.titulo)}">`:''}
+  <div class="dlg-texto">
+    <div class="dlg-id">${avatar(p,'dlg-avatar')}<div><span class="eyebrow">${esc(p.tipo||'Projeto')} · Extensão do LIAC</span><h2 id="dt">${esc(p.titulo)}</h2><p>${esc(p.autor)} · ${esc(p.curso)} · UNEMAT Alto Araguaia</p></div></div>
+    <h4>Sobre o projeto</h4><p>${esc(p.oque)}</p>
+    <h4>Duração</h4><p>${esc(p.duracao)}</p>
+    <h4>Objetivo</h4><p>${esc(p.objetivo)}</p>
+    <h4>O que foi entregue</h4><ul>${(p.entregue||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  if(p.link)h+=`<p class="dlg-link"><a class="btn btn-primary" href="${esc(p.link)}" target="_blank" rel="noopener noreferrer">Acessar o projeto online <svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg><span class="sr-only"> (abre em nova aba)</span></a></p>`;
+  if(p.depoimento)h+=`<blockquote>“${esc(p.depoimento)}”<small>${esc(p.depoente||p.autor)}</small></blockquote>`;
+  h+='</div>';
+  dc.innerHTML=h;
+  dc.querySelector('.dlg-fechar').addEventListener('click',()=>dlg.close());
+  dlg.showModal();dc.scrollTop=0;
+}
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* Busca e filtro de projetos */
+const qEl=document.getElementById('q'),chipsEl=document.getElementById('chips'),contEl=document.getElementById('cont'),vazioEl=document.getElementById('vazio');
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+let tipoSel='Todos';
+['Todos',...new Set(PROJETOS.map(p=>p.tipo).filter(Boolean))].forEach(t=>{
+  const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',t==='Todos');
+  b.addEventListener('click',()=>{tipoSel=t;[...chipsEl.children].forEach(x=>x.setAttribute('aria-pressed',x===b));filtrar()});
+  chipsEl.appendChild(b)});
+function filtrar(){const palavras=norm(qEl.value.trim()).split(/\s+/).filter(Boolean);let n=0;
+  [...cards.children].forEach(c=>{const p=PROJETOS[c.dataset.i];
+    const txt=norm([p.titulo,p.chamada,p.sub,p.autor,p.tipo,p.curso,p.oque,p.objetivo,(p.entregue||[]).join(' ')].join(' '));
+    const ok=(tipoSel==='Todos'||p.tipo===tipoSel)&&palavras.every(w=>txt.includes(w));
+    c.hidden=!ok;if(ok)n++});
+  vazioEl.hidden=n>0;contEl.textContent=n+(n===1?' projeto':' projetos')}
+qEl.addEventListener('input',filtrar);filtrar();
+</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

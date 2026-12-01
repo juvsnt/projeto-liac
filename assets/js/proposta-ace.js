@@ -180,7 +180,7 @@
     }
   }
 
-  function mostrarEtapa(step) {
+  function mostrarEtapa(step, rolar) {
     document.querySelectorAll('.ace-step').forEach(function (fs) {
       var ativo = fs.getAttribute('data-step') === step;
       fs.disabled = !ativo;
@@ -189,7 +189,7 @@
     atualizarProgresso(step);
     atualizarBotoes();
     document.getElementById('aceSubmitError').hidden = true;
-    progressWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (rolar !== false) progressWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function proximaEtapa(atual) {
@@ -372,5 +372,5 @@
   }
 
   /* ---- Estado inicial ---- */
-  mostrarEtapa(etapaAtual);
+  mostrarEtapa(etapaAtual, false);
 })();

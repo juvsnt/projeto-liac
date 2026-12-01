@@ -11,10 +11,17 @@ Todo o conteúdo é baseado nos materiais oficiais do projeto, incluídos neste 
 ## Estrutura
 
 ```
-index.html              página única com todas as seções
-assets/css/style.css     design system (cores, tipografia, componentes)
-assets/js/main.js        navegação, menu mobile, animações de entrada
-assets/img/favicon.svg   ícone do site
+index.html                 página principal com todas as seções
+projetos.html              Projetos LIAC: produções dos estudantes (conteúdo de
+                           Elen Carla Abreu dos Santos; para incluir um projeto,
+                           edite a lista PROJETOS no fim do arquivo)
+proposta-ace.html          formulário de Proposta Individual de ACE
+assets/css/style.css       design system (mesma identidade da página do professor:
+                           verde #1e4d38, dourado, fonte do sistema, modo escuro)
+assets/css/projetos.css    estilos específicos da página Projetos LIAC
+assets/js/main.js          navegação, menu mobile, animações de entrada
+assets/img/projetos/       fotos dos estudantes e imagens dos projetos
+assets/img/favicon.svg     ícone do site
 ```
 
 Não há passo de build: é só HTML/CSS/JS servido diretamente.
